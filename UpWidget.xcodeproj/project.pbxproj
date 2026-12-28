@@ -1,0 +1,454 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		04326F5DEC66D55446185634 /* UpModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C7C19F978781727FF383F3E /* UpModels.swift */; };
+		0B832F3F25ED9A3EA3BE8586 /* UpModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C7C19F978781727FF383F3E /* UpModels.swift */; };
+		1038D2947F02D04B7499CC0F /* UpTransactionsWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21F6033A4143E6F0A60EFB6A /* UpTransactionsWidget.swift */; };
+		147D2F31B11BB28F04D5170F /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE1CD5EAD37EE7672BF0382E /* ContentView.swift */; };
+		26BC22A20FF25CC51AE2395F /* Keychain.swift in Sources */ = {isa = PBXBuildFile; fileRef = 930AC783031FF041B945AD59 /* Keychain.swift */; };
+		2A29B185961BCD11892D53B7 /* Keychain.swift in Sources */ = {isa = PBXBuildFile; fileRef = 930AC783031FF041B945AD59 /* Keychain.swift */; };
+		3E1B9C30884CB2E91546C226 /* Preview Content in Resources */ = {isa = PBXBuildFile; fileRef = 567E8C8919A274FF0AE1A4E9 /* Preview Content */; };
+		3EB1870BE31ADAFB24B453CF /* UpWidgetBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FDA266B786BD9A53D004454 /* UpWidgetBundle.swift */; };
+		451DAF6F645122136530B5D3 /* UpWidgetApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72870ADEDCDAFEB2A3B38F12 /* UpWidgetApp.swift */; };
+		55D95F1F0DA9E35D08A72D45 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = CFDBAC21689581B04CB7ABB5 /* Assets.xcassets */; };
+		6E33F0FA08AA2ECAD09D1297 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3891DDE98CBC77BFF38DCF15 /* Assets.xcassets */; };
+		AC62E12E2FEF093EF87CF4F3 /* FeedCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = 396D445C21EA3A9BC1D8412E /* FeedCache.swift */; };
+		AFE2BDBD357158758A80F64E /* UpWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = A30D2DF6E70FECEA4890540C /* UpWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		B5C976C688DFBF4D790A2FF2 /* UpAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7EB2A9248D6311FDCB4EC93D /* UpAPI.swift */; };
+		D51D4F4F9FB2EF4AA1AB69A9 /* Provider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7FB1166C66612F1B361D6DFD /* Provider.swift */; };
+		DDFBEE6066A17F6618329B18 /* FeedCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = 396D445C21EA3A9BC1D8412E /* FeedCache.swift */; };
+		F2CE41720A4CE755849E79C3 /* UpAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7EB2A9248D6311FDCB4EC93D /* UpAPI.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		03DE1CD2666B7AC37A145EEF /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9831A0ED7992645038323751;
+			remoteInfo = UpWidgetExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		354DE1AFDDAA7FBB961D5290 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				AFE2BDBD357158758A80F64E /* UpWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		21F6033A4143E6F0A60EFB6A /* UpTransactionsWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UpTransactionsWidget.swift; sourceTree = "<group>"; };
+		2FDA266B786BD9A53D004454 /* UpWidgetBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UpWidgetBundle.swift; sourceTree = "<group>"; };
+		3891DDE98CBC77BFF38DCF15 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		396D445C21EA3A9BC1D8412E /* FeedCache.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedCache.swift; sourceTree = "<group>"; };
+		3FB6BD64A997C517BC11CC6E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		567E8C8919A274FF0AE1A4E9 /* Preview Content */ = {isa = PBXFileReference; lastKnownFileType = folder; path = "Preview Content"; sourceTree = "<group>"; };
+		58940B1E63ACE58C05003026 /* UpWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = UpWidget.entitlements; sourceTree = "<group>"; };
+		72870ADEDCDAFEB2A3B38F12 /* UpWidgetApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UpWidgetApp.swift; sourceTree = "<group>"; };
+		7EB2A9248D6311FDCB4EC93D /* UpAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UpAPI.swift; sourceTree = "<group>"; };
+		7FB1166C66612F1B361D6DFD /* Provider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Provider.swift; sourceTree = "<group>"; };
+		930AC783031FF041B945AD59 /* Keychain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Keychain.swift; sourceTree = "<group>"; };
+		9933392879621849F00BD20A /* UpWidgetExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = UpWidgetExtension.entitlements; sourceTree = "<group>"; };
+		9C7C19F978781727FF383F3E /* UpModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UpModels.swift; sourceTree = "<group>"; };
+		A30D2DF6E70FECEA4890540C /* UpWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = UpWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		BE1CD5EAD37EE7672BF0382E /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		CFDBAC21689581B04CB7ABB5 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		EF8F45FD172D555604F9D2AB /* UpWidget.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = UpWidget.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		30DF5DB2668C55DBD174B4FC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F001BC2AF9EB5498B3360756 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		00C45FD35CB0F9C5F764F070 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				EF8F45FD172D555604F9D2AB /* UpWidget.app */,
+				A30D2DF6E70FECEA4890540C /* UpWidgetExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		7A6860A1A04070265E6C4DE6 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				9C7C19F978781727FF383F3E /* UpModels.swift */,
+				930AC783031FF041B945AD59 /* Keychain.swift */,
+				396D445C21EA3A9BC1D8412E /* FeedCache.swift */,
+				7EB2A9248D6311FDCB4EC93D /* UpAPI.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		ADCF10F76EBF2A74473E9DC4 = {
+			isa = PBXGroup;
+			children = (
+				7A6860A1A04070265E6C4DE6 /* Shared */,
+				CF8D0BD4B75E8C2C174692A5 /* UpWidget */,
+				DB1B645D927A85C5D0FC9BC3 /* UpWidgetExtension */,
+				00C45FD35CB0F9C5F764F070 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		CF8D0BD4B75E8C2C174692A5 /* UpWidget */ = {
+			isa = PBXGroup;
+			children = (
+				72870ADEDCDAFEB2A3B38F12 /* UpWidgetApp.swift */,
+				BE1CD5EAD37EE7672BF0382E /* ContentView.swift */,
+				CFDBAC21689581B04CB7ABB5 /* Assets.xcassets */,
+				58940B1E63ACE58C05003026 /* UpWidget.entitlements */,
+				567E8C8919A274FF0AE1A4E9 /* Preview Content */,
+			);
+			path = UpWidget;
+			sourceTree = "<group>";
+		};
+		DB1B645D927A85C5D0FC9BC3 /* UpWidgetExtension */ = {
+			isa = PBXGroup;
+			children = (
+				2FDA266B786BD9A53D004454 /* UpWidgetBundle.swift */,
+				7FB1166C66612F1B361D6DFD /* Provider.swift */,
+				21F6033A4143E6F0A60EFB6A /* UpTransactionsWidget.swift */,
+				3891DDE98CBC77BFF38DCF15 /* Assets.xcassets */,
+				3FB6BD64A997C517BC11CC6E /* Info.plist */,
+				9933392879621849F00BD20A /* UpWidgetExtension.entitlements */,
+			);
+			path = UpWidgetExtension;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		29C7B681C8D62CBAC94D51C0 /* UpWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 23746EFE221170E24101FE05 /* Build configuration list for PBXNativeTarget "UpWidget" */;
+			buildPhases = (
+				8682261519D15BD64A9E5D31 /* Sources */,
+				F001BC2AF9EB5498B3360756 /* Frameworks */,
+				E28FAD8F60ECDED9B4AD087A /* Resources */,
+				354DE1AFDDAA7FBB961D5290 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				7DFE1AC917ED27AC03D00C01 /* PBXTargetDependency */,
+			);
+			name = UpWidget;
+			productName = UpWidget;
+			productReference = EF8F45FD172D555604F9D2AB /* UpWidget.app */;
+			productType = "com.apple.product-type.application";
+		};
+		9831A0ED7992645038323751 /* UpWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 37D8ED7E760A9557D89E0E50 /* Build configuration list for PBXNativeTarget "UpWidgetExtension" */;
+			buildPhases = (
+				597FD57E57ED99CEBFF1BB02 /* Sources */,
+				30DF5DB2668C55DBD174B4FC /* Frameworks */,
+				3F447DE10FA5EDEA89764824 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = UpWidgetExtension;
+			productName = UpWidgetExtension;
+			productReference = A30D2DF6E70FECEA4890540C /* UpWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		98F54143AB4E86B28C3AFEE0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					29C7B681C8D62CBAC94D51C0 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					9831A0ED7992645038323751 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = 3D29D9F3A882C4202964FB56 /* Build configuration list for PBXProject "UpWidget" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = ADCF10F76EBF2A74473E9DC4;
+			productRefGroup = 00C45FD35CB0F9C5F764F070 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				29C7B681C8D62CBAC94D51C0 /* UpWidget */,
+				9831A0ED7992645038323751 /* UpWidgetExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3F447DE10FA5EDEA89764824 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6E33F0FA08AA2ECAD09D1297 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E28FAD8F60ECDED9B4AD087A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				55D95F1F0DA9E35D08A72D45 /* Assets.xcassets in Resources */,
+				3E1B9C30884CB2E91546C226 /* Preview Content in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		597FD57E57ED99CEBFF1BB02 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3EB1870BE31ADAFB24B453CF /* UpWidgetBundle.swift in Sources */,
+				D51D4F4F9FB2EF4AA1AB69A9 /* Provider.swift in Sources */,
+				1038D2947F02D04B7499CC0F /* UpTransactionsWidget.swift in Sources */,
+				0B832F3F25ED9A3EA3BE8586 /* UpModels.swift in Sources */,
+				26BC22A20FF25CC51AE2395F /* Keychain.swift in Sources */,
+				AC62E12E2FEF093EF87CF4F3 /* FeedCache.swift in Sources */,
+				B5C976C688DFBF4D790A2FF2 /* UpAPI.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8682261519D15BD64A9E5D31 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				451DAF6F645122136530B5D3 /* UpWidgetApp.swift in Sources */,
+				147D2F31B11BB28F04D5170F /* ContentView.swift in Sources */,
+				04326F5DEC66D55446185634 /* UpModels.swift in Sources */,
+				2A29B185961BCD11892D53B7 /* Keychain.swift in Sources */,
+				DDFBEE6066A17F6618329B18 /* FeedCache.swift in Sources */,
+				F2CE41720A4CE755849E79C3 /* UpAPI.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		7DFE1AC917ED27AC03D00C01 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 9831A0ED7992645038323751 /* UpWidgetExtension */;
+			targetProxy = 03DE1CD2666B7AC37A145EEF /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		4DFBB969EBF8FA1AB6F538AD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = UpWidgetExtension/UpWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = UpWidgetExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Up Widget";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../../../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = net.arjunbaheti.UpWidget.UpWidgetExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Release;
+		};
+		62C0502E9DD2F4A0E153A290 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		754064D2901B6752E802BA06 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = UpWidget/UpWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"UpWidget/Preview Content\"";
+				DEVELOPMENT_TEAM = 733LKFC8YU;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.finance";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = net.arjunbaheti.UpWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Debug;
+		};
+		831F0B0E7AD0243B76867D45 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = UpWidget/UpWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"UpWidget/Preview Content\"";
+				DEVELOPMENT_TEAM = 733LKFC8YU;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.finance";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = net.arjunbaheti.UpWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Release;
+		};
+		A1076DB52F6D567F23A74575 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				SDKROOT = macosx;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		EB3272907FFE436E01AC267F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = UpWidgetExtension/UpWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = UpWidgetExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Up Widget";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../../../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = net.arjunbaheti.UpWidget.UpWidgetExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		23746EFE221170E24101FE05 /* Build configuration list for PBXNativeTarget "UpWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				754064D2901B6752E802BA06 /* Debug */,
+				831F0B0E7AD0243B76867D45 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		37D8ED7E760A9557D89E0E50 /* Build configuration list for PBXNativeTarget "UpWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EB3272907FFE436E01AC267F /* Debug */,
+				4DFBB969EBF8FA1AB6F538AD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3D29D9F3A882C4202964FB56 /* Build configuration list for PBXProject "UpWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				62C0502E9DD2F4A0E153A290 /* Debug */,
+				A1076DB52F6D567F23A74575 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+}
